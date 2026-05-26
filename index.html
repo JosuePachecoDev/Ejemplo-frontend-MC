@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffe Monster | Example Page</title>
+    <link rel="stylesheet" href="styles/layout.css">
+    <link rel="stylesheet" href="styles/generals.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="media/coffe-monster-isotype.png" type="image/ico">
+</head>
+
+<body class="white-bg-color flex no-margin no-padding">
+    <div class="body">
+        <nav class="white-bg-color">
+            <div class="iso flex completely-centred">
+                <img width="64px" height="auto" src="media/coffe-monster-isotype.png" alt="Coffe Monster isotype"
+                    class="isotype">
+            </div>
+
+            <div class="pages flex">
+                <ul class="flex no-margin uppertext page-list">
+                    <li class="cursor-pointer page">Menu</li>
+                    <li class="cursor-pointer on-page page">Rewards</li>
+                    <li class="cursor-pointer page">Gift cards</li>
+                </ul>
+            </div>
+
+            <div class="flex completely-centred find">
+                <div class="flex completely-centred cursor-pointer" onclick="buttonAlert()">
+                    <svg class="svg" fill="#000000" width="20px" version="1.1" xmlns="http://www.w3.org/2000/svg"
+                        xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 147.8 200"
+                        style="enable-background:new 0 0 147.8 200;" xml:space="preserve">
+                        <title>spot-marked</title>
+                        <path
+                            d="M74.2,0.1h-0.6C4.3,0.6-13.8,75.4,9.8,116.1c9.9,17,39.3,57.9,54.6,78.9c3.9,5.3,11.3,6.4,16.5,2.5c1-0.7,1.8-1.6,2.5-2.5c15.3-21,44.8-61.9,54.6-78.9C161.6,75.4,143.5,0.6,74.2,0.1z M73.6,97.9c-11.6,0-20.9-9.4-20.9-20.9c0-11.6,9.4-20.9,20.9-20.9c11.6,0,20.9,9.4,20.9,20.9S85.2,97.9,73.6,97.9C73.6,97.9,73.6,97.9,73.6,97.9z" />
+                    </svg>
+                    Find a store
+                </div>
+            </div>
+
+            <div class="buttons flex completely-centred">
+                <button class="white-button cursor-pointer" onclick="buttonAlert()">Sign in</button>
+                <button class="black-button cursor-pointer" onclick="buttonAlert()">Join now</button>
+            </div>
+        </nav>
+
+        <div class="sticky-line strong-green-bg-color">
+            <h1 class="white-text-color no-margin"><span class="uppertext">This is an example website,</span> just for
+                practice. If you want see the really page, go to <a href="https://www.starbucks.com/rewards">Starbucks®
+                    Rewards</a>.</h1>
+        </div>
+
+        <section id="join-banner">
+            <div class="join-banner white-text-color flex column">
+                <div>
+                    <span class="uppertext">Free coffe is a tap away</span>
+                    <p>Join now to start earning rewards.</p>
+                    <button class="white-button cursor-pointer" onclick="buttonAlert()">Join now</button>
+                    <p>Or <a href="#">join in the app</a> for the best experience.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="steps-to-start flex completely-centred centred-text">
+            <div>
+                <div class="grid-header flex column completely-centred">
+                    <h2 class="no-margin">Getting started is easy</h2>
+                    <p>Earn starts and get rewarded in a few easy steps.</p>
+                </div>
+                <div class="one flex column completely-centred">
+                    <label for="first-step" class="flex completely-centred">1</label>
+                    <h3 id="first-step">Create an account</h3>
+                    <p>To get started, <a href="#join-banner">join now</a>. You can also <a href="#">join in the app</a>
+                        to get access to the full range of Coffe Monster Rewards benefits.</p>
+                </div>
+
+                <div class="two flex column completely-centred">
+                    <label for="second-step" class="flex completely-centred">2</label>
+                    <h3 id="second-step">Order and pay how you'd like</h3>
+                    <p>Use cash, credit/debit card or save some time and pay rigth through the app. You'll collect Stars
+                        all ways. <a href="#">Learn how</a>.</p>
+                </div>
+
+                <div class="three flex column completely-centred">
+                    <label for="third-step" class="flex completely-centred">3</label>
+                    <h3 id="third-step">Earn Stars, get Rewards</h3>
+                    <p>As you earn Stars, you can redeem them for Rewards like free food, drinks, and more. Start
+                        redeeming with as little as 25 Stars!</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="get-favorites">
+            <div class="flex completely-centred">
+                <h2>Get your favorites for free</h2>
+                <div class="flex points">
+                    <div class="flex cursor-pointer earned-points cant-selected" id="d25p">
+                        <span>25</span>
+                        <img src="media/star-icon.svg" alt="">
+                    </div>
+                    <div class="flex cursor-pointer earned-points" id="d50p">
+                        <span>50</span>
+                        <img src="media/star-icon.svg" alt="">
+                    </div>
+                    <div class="flex cursor-pointer earned-points" id="d150p">
+                        <span>150</span>
+                        <img src="media/star-icon.svg" alt="">
+                    </div>
+                    <div class="flex cursor-pointer earned-points" id="d200p">
+                        <span>200</span>
+                        <img src="media/star-icon.svg" alt="">
+                    </div>
+                    <div class="flex cursor-pointer earned-points" id="d400p">
+                        <span>400</span>
+                        <img src="media/star-icon.svg" alt="">
+                    </div>
+                </div>
+            </div>
+            <section class="customize-drink flex completely-centred">
+                <div>
+                    <div class=" flex drink-description-track">
+                        <div class="drink-description-container flex completely-centred">
+                            <img src="https://png.pngtree.com/png-clipart/20240315/original/pngtree-viennese-coffee-reminiscent-of-cafe-mocha-european-drink-that-contains-espresso-png-image_14593740.png"
+                                alt="" width="200px" height="auto">
+                            <div>
+                                <h2>Drink 1</h2>
+                                <p>Make your drink just rigth with an extra expresso shot, dairy substitute or a dash of
+                                    your favorite syrup.</p>
+                            </div>
+                        </div>
+                        <div class="drink-description-container flex completely-centred">
+                            <img src="https://png.pngtree.com/png-clipart/20240315/original/pngtree-viennese-coffee-reminiscent-of-cafe-mocha-european-drink-that-contains-espresso-png-image_14593740.png"
+                                alt="" width="200px" height="auto">
+                            <div>
+                                <h2>Drink 2</h2>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum voluptatum repellat
+                                    beatae voluptatem laborum maiores, optio inventore praesentium consequatur in omnis!
+                                    Provident minus, facere tempora maxime aperiam animi repellat corporis.</p>
+                            </div>
+                        </div>
+                        <div class="drink-description-container flex completely-centred">
+                            <img src="https://png.pngtree.com/png-clipart/20240315/original/pngtree-viennese-coffee-reminiscent-of-cafe-mocha-european-drink-that-contains-espresso-png-image_14593740.png"
+                                alt="" width="200px" height="auto">
+                            <div>
+                                <h2>Drink 3</h2>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum voluptatum repellat
+                                    beatae voluptatem laborum maiores, optio inventore praesentium consequatur in omnis!
+                                    Provident minus, facere tempora maxime aperiam animi repellat corporis.</p>
+                            </div>
+                        </div>
+                        <div class="drink-description-container flex completely-centred">
+                            <img src="https://png.pngtree.com/png-clipart/20240315/original/pngtree-viennese-coffee-reminiscent-of-cafe-mocha-european-drink-that-contains-espresso-png-image_14593740.png"
+                                alt="" width="200px" height="auto">
+                            <div>
+                                <h2>Drink 4</h2>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum voluptatum repellat
+                                    beatae voluptatem laborum maiores, optio inventore praesentium consequatur in omnis!
+                                    Provident minus, facere tempora maxime aperiam animi repellat corporis.</p>
+                            </div>
+                        </div>
+                        <div class="drink-description-container flex completely-centred">
+                            <img src="https://png.pngtree.com/png-clipart/20240315/original/pngtree-viennese-coffee-reminiscent-of-cafe-mocha-european-drink-that-contains-espresso-png-image_14593740.png"
+                                alt="" width="200px" height="auto">
+                            <div>
+                                <h2>Drink 5</h2>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum voluptatum repellat
+                                    beatae voluptatem laborum maiores, optio inventore praesentium consequatur in omnis!
+                                    Provident minus, facere tempora maxime aperiam animi repellat corporis.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section class="extras flex completely-centred">
+            <div class="centred-text">
+                <div class="grid-header flex column completely-centred">
+                    <h2 class="no-margin">Endless extras</h2>
+                    <p>Joining Coffe Monster rewards means unlocking access to exclusive benefits. Say hello to easy
+                        ordering, tasty Rewards and-yes, free,coffe.</p>
+                </div>
+
+                <div class="one">
+                    <img src="https://www.starbucks.com/weblx/images/rewards/benefits/1-fun-freebies.jpg" alt="">
+                    <h2>Fun freebies</h2>
+                    <p>Not only can you earn free coffe, look forward to a birthday treat plus coffe and tea refills.
+                    </p>
+                    <a href="#">Learn more</a>
+                </div>
+
+                <div class="two">
+                    <img src="https://www.starbucks.com/weblx/images/rewards/benefits/2-order-and-pay-ahead.jpg" alt="">
+                    <h2>Order & pay ahead</h2>
+                    <p>Enjoy the convenience of in-store, curbside or drive-thru pickup at select stores.</p>
+                    <a href="#">Learn more</a>
+                </div>
+
+                <div class="three">
+                    <img src="https://www.starbucks.com/weblx/images/rewards/benefits/3-get-to-free-faster.jpg" alt="">
+                    <h2>Get to free faster</h2>
+                    <p>Earn Stars even quicker with Bonus Star challenges, Double Star Days and exciting games.</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="rewards">
+            <div class="flex column">
+                <h2>Cash or card, you earn Stars</h2>
+                <p class="no-margin">No matter how you pay, you can earn Stars with your morning coffee. Those Stars add
+                    up to (really delicious) Rewards.</p>
+                <div class="rewards-general-container">
+                    <div class="flex">
+                        <div class="rewards-cost">
+                            <h2>1 <span>
+                                    <img src="media/black-star-icon.svg" alt="">
+                                </span> per dollar</h2>
+                            <p>Pay as you go</p>
+                        </div>
+
+                        <div class="reward-step flex">
+                            <div class="icon"></div>
+                            <div>
+                                <h3>Scan and pay separately</h3>
+                                <p>Use cash or credit/debit card at the register.</p>
+                            </div>
+                        </div>
+
+                        <div class="reward-step flex">
+                            <div class="icon"></div>
+                            <div>
+                                <h3>Save payment in the app</h3>
+                                <p>Check-out faster by saving a credit/debit card or PayPal to your account. You'll be
+                                    able
+                                    to order ahead or scan and pay at the register in one step.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dl"></div>
+
+                    <div class="flex">
+                        <div class="rewards-cost">
+                            <h2>2 <span>
+                                    <img src="media/black-star-icon.svg" alt="">
+                                </span> per dollar</h2>
+                            <p>Pay as you go</p>
+                        </div>
+
+                        <div class="reward-step flex">
+                            <div class="icon"></div>
+                            <div>
+                                <h3>Preload</h3>
+                                <p>To save time and earn Stars twice as fast, add money to your digital Coffe® Card
+                                    using
+                                    any payment option. Scan and pay in one step or order ahead in the app.</p>
+                            </div>
+                        </div>
+
+                        <div class="reward-step flex">
+                            <div class="icon"></div>
+                            <div>
+                                <h3>Register your gift card</h3>
+                                <p>Then use it to pay through the app. You can even consolidatw balances from multiple
+                                    cards
+                                    in one place.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dl"></div>
+
+                    <div class="flex">
+                        <div class="rewards-cost">
+                            <h2>Up to 3 <span>
+                                    <img src="media/black-star-icon.svg" alt="">
+                                </span> per dollar</h2>
+                            <p>With Coffe Monster rewards</p>
+                        </div>
+
+                        <div class="reward-step flex">
+                            <div class="icon"></div>
+                            <div>
+                                <h3>Earn Stars even faster</h3>
+                                <p>Earn Stars on all purchases you make with our <a href="#">credit card</a> in and
+                                    outside of Coffe Monster. Earn 1 Star per $1 when you digitally preload your Coffe
+                                    Monster Card with your Coffe Monster rewards, and earn 2 Stars per $1 when you pay
+                                    with that preloaded Coffe Monster Card.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <div class="flex completely-centred column">
+                <p>Esta página <strong><i>no</i></strong> es una publicación oficial de <a
+                        href="https://www.starbucks.com/" target="_blank">Starbucks®</a>, y fué elaborada con proposito
+                    excusivamente académicos.</p>
+                <p>La estructura de este sitio web está basada en el sitio <a href="https://www.starbucks.com/rewards"
+                        target="_blank">Starbucks® Rewards</a>, como se menciona en la parte superior de la página.</p>
+                <p>El isologo y algunas otras imagenes usadas en esta página se sustrajeron de <a
+                        href="https://www.freepik.es/" target="_blank">Freepick</a> y modificaron para coincidir con la
+                    paleta de colores.</p>
+                <p>La paleta de colores está inspirada en los colores de <a href="https://www.starbucks.com/"
+                        target="_blank">Starbucks®</a> (no son los mismos).</p>
+                <p>Todos los iconos (jpg, svg, ico) contenidos en el directorio "media/" fueron elaborados por <a
+                        href="https://github.com/JosuePachecoDev">Josué Pacheco</a>, todos los derechos reservados©.</p>
+            </div>
+        </footer>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

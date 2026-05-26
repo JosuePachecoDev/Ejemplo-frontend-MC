@@ -1,0 +1,81 @@
+html {
+    font-family: "Kantumruy Pro", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+.flex {
+    display: flex;
+}
+
+.no-margin {
+    margin: 0;
+}
+
+.no-padding {
+    padding: 0;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.black-button {
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+}
+
+.white-button {
+    background-color: #ffffff;
+    border: solid 2px #000000;
+}
+
+.white-green-button {
+    background-color: #008248;
+    border: none;
+}
+
+button {
+    border-radius: 1rem;
+    padding: 8px 1.25rem;
+    margin: 0 0.5rem;
+    font-weight: 500;
+    box-sizing: border-box;
+}
+
+button:active {
+    background-color: #1e3932;
+    color: #ffffff;
+}
+
+.uppertext {
+    text-transform: uppercase;
+}
+
+h1, h2, h3, h4, h6 {
+    font-weight: 550;
+}
+
+.completely-centred {
+    justify-content: center;
+    align-items: center;
+}
+
+/* ----------- COLORS AND FIILS --------- */
+.white-bg-color {
+    background-color: #ffffff;
+}
+
+.strong-green-bg-color {
+    background-color: #1e3932;
+}
+
+.white-text-color {
+    color: #ffffff;
+}
+
+.column {
+    flex-direction: column;
+}

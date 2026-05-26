@@ -1,0 +1,188 @@
+nav ul {
+    justify-content: space-between;
+    list-style: none;
+    width: 16rem;
+    font-weight: 600;
+    padding: 0;
+}
+
+.on-page {
+    border-bottom: 4px solid #008248;
+}
+
+.find svg {
+    margin-right: 16px;
+}
+
+.sticky-line {
+    font-size: 0.4rem;
+}
+
+.sticky-line a {
+    color: inherit;
+}
+
+.join-banner {
+    background-image: url("https://images.pexels.com/photos/31827455/pexels-photo-31827455/free-photo-of-cafe-artistico.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2");
+    background-position: top center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 640px;
+}
+
+.join-banner div {
+    width: 465px;
+    text-shadow: #000000 1px 1px 12px;
+}
+
+.join-banner div>span {
+    font-size: 3rem;
+}
+
+.join-banner a {
+    color: inherit;
+}
+
+.grid-header p {
+    max-width: 650px;
+}
+
+.steps-to-start label {
+    border: solid 2px #008248;
+    border-radius: 22px;
+    width: 40px;
+    height: 40px;
+    font-weight: 500;
+}
+
+.steps-to-start a {
+    color: #008248;
+}
+
+.get-favorites {
+    background-color: #f1f8f6;
+}
+
+.points {
+    align-items: start;
+    margin-top: 1rem;
+}
+
+.earned-points {
+    height: 3.6rem;
+    width: 6rem;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+}
+
+/* input[type="radio"] {
+    display: none;
+} */
+
+.cant-selected {
+    background-color: #d4e9e2;
+    border-radius: 8px 8px 0 0;
+}
+
+.earned-points > span {
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.points img {
+    width: 12px;
+    height: 30px;
+    margin-left: 2px;
+}
+
+.customize-drink {
+    background-color: #d4e9e2;
+    padding: 4rem 0;
+}
+
+
+.customize-drink > div {
+    overflow: hidden;
+    width: 710px;
+}
+
+.drink-description-track {
+    transition: transform 1.2s ease;
+}
+
+.drink-description-container img {
+    width: 250px;
+}
+
+.drink-description-container > div {
+    width: 460px;
+}
+
+.extras img {
+    width: 120px;
+    height: auto;
+}
+
+.extras a {
+    color: #008248;
+}
+
+.rewards {
+    background-color: #f3f1e7;
+}
+
+.rewards-cost {
+    width: 20%;
+    margin-left: 4rem;
+}
+
+.reward-step {
+    width: 32%;
+    align-items: center;
+    margin-right: 2rem;
+}
+
+.icon {
+    /* width: 80px;
+    height: 80px; */
+    aspect-ratio: 1/1;
+    height: 6rem;
+    background-color: #008248;
+    margin-right: 1rem;
+}
+
+.rewards-general-container img {
+    width: 12px;
+    height: auto;
+}
+
+.dl {
+    width: 100%;
+    height: 1px;
+    background-color: #c3c3c3;
+    margin: 2rem 0;
+}
+
+.rewards a {
+    color: #008248;
+}
+
+footer {
+    background-color: #212121;
+    color: #ffffff;
+}
+
+footer a {
+    color: inherit;
+}
+
+@media (hover: hover) {
+    nav .find:hover {
+        color: #1e3932;
+
+        .svg {
+            fill: #1e3932;
+        }
+    }
+}

@@ -1,0 +1,165 @@
+body {
+    justify-content: center;
+}
+
+.body {
+    width: 100%;
+    max-width: 1920px;
+    padding: 0;
+}
+
+nav {
+    display: grid;
+    grid-template-areas: "iso pag pag pag pag find but";
+    padding: 8px 40px 0 40px;
+}
+
+.iso {
+    grid-area: iso;
+}
+
+.pages {
+    grid-area: pag;
+}
+
+.find {
+    grid-area: find;
+}
+
+.buttons {
+    grid-area: but;
+}
+
+nav ul li {
+    box-sizing: border-box;
+    align-content: center;
+    height: 7rem;
+}
+
+.sticky-line {
+    position: sticky;
+    top: 0;
+    font-size: 0.5rem;
+    height: 2.5rem;
+    align-content: center;
+}
+
+.sticky-line > h1 {
+    margin: 0 4rem;
+}
+
+.join-banner {
+    justify-content: center;
+    padding-left: 8%;
+}
+
+.steps-to-start > div {
+    display: grid;
+    grid-template-areas: "grid-header grid-header grid-header"
+    "one two three";
+    /* row-gap: 1rem; */
+    column-gap: 4rem;
+    width: 90%;
+    height: 400px;
+    margin: 4rem;
+}
+
+.grid-header {
+    grid-area: grid-header;
+}
+
+.one {
+    grid-area: one;
+}
+
+.two {
+    grid-area: two;
+}
+
+.three {
+    grid-area: three;
+}
+
+.centred-text {
+    text-align: center;
+}
+
+.get-favorites > div {
+    padding-top: 2rem;
+    flex-direction: column;
+}
+
+.points > div {
+    margin: 0 8px;
+}
+
+.extras {
+    padding: 6rem 4rem;
+}
+
+.extras > div {
+    display: grid;
+    grid-template-areas: "grid-header grid-header grid-header"
+    "one two three";
+    row-gap: 2rem;
+}
+
+.rewards {
+    padding: 2rem 0;
+}
+
+.rewards > div {
+    align-items: center;
+}
+
+.rewards-general-container {
+    width: 92%;
+    margin-top: 2rem;
+}
+
+footer {
+    padding: 2rem;
+}
+
+@media (max-width: 1200px) {
+    nav {
+        grid-template-areas: "iso iso find but" "pag pag pag pag";
+        padding-top: 32px;
+    }
+
+    .pages {
+        justify-content: center;
+    }
+
+    nav ul li {
+        height: 4.5rem;
+    }
+}
+
+@media (max-width: 800px) {
+    .sticky-line {
+        text-align: center;
+        padding: 4px 0;
+    }
+
+    .sticky-line > h1 {
+        margin: 0 3rem;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        grid-template-areas: "iso find but" "pag pag pag";
+    }
+}
+
+@media (max-width: 650px) {
+    nav {
+        grid-template-areas: "iso but" "find find" "pag pag";
+        row-gap: 1rem;
+    }
+
+    nav ul li {
+        height: 4rem;
+    }
+}
